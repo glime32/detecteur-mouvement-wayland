@@ -25,6 +25,8 @@ C'est surtout un exercice pour apprendre à capturer l'écran proprement sous Wa
 
 ## Installation
 
+**Télécharger :** [dernière version](https://github.com/glime32/detecteur-mouvement-wayland/releases/latest), prêt à servir.
+
 Avec le Python du système (pas un venv, sinon `gi` est introuvable) :
 
 ```bash

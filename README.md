@@ -25,6 +25,8 @@ Mostly an exercise in capturing the screen *properly* under Wayland from Python,
 
 ## Run
 
+**Download:** [latest release](https://github.com/glime32/detecteur-mouvement-wayland/releases/latest), ready to use.
+
 ```bash
 sudo pacman -S --needed python-pyqt6 python-numpy python-gobject \
     gst-plugins-base gst-plugins-good gst-plugin-pipewire xdg-desktop-portal-kde
